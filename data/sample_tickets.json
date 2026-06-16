@@ -1,0 +1,82 @@
+[
+  {
+    "test_id": "TC-001",
+    "description": "Password reset — high confidence, should auto-resolve",
+    "message": "Hi, I forgot my password and can't log into my computer. My username is jsmith. Please help!",
+    "user_id": "emp-1001",
+    "user_email": "mashapoguajay@gmail.com",
+    "expected_category": "password_reset",
+    "expected_priority": "medium",
+    "expected_auto_resolve": true
+  },
+  {
+    "test_id": "TC-002",
+    "description": "Account lockout — should auto-resolve",
+    "message": "My account got locked out after trying to log in too many times. I can't get into Windows. User: mary.jones",
+    "user_id": "emp-1002",
+    "user_email": "mary.jones@company.com",
+    "expected_category": "password_reset",
+    "expected_priority": "high",
+    "expected_auto_resolve": true
+  },
+  {
+    "test_id": "TC-003",
+    "description": "VPN connection failure — should auto-resolve",
+    "message": "I'm working from home and my Cisco AnyConnect VPN keeps failing with error 433. I can't access any internal systems.",
+    "user_id": "emp-1003",
+    "user_email": "bob.wilson@company.com",
+    "expected_category": "vpn_issue",
+    "expected_priority": "high",
+    "expected_auto_resolve": true
+  },
+  {
+    "test_id": "TC-004",
+    "description": "Software installation request — auto-resolve via Software Center",
+    "message": "I need Visual Studio Code installed on my laptop. Machine name: LAPTOP-BOB01",
+    "user_id": "emp-1004",
+    "user_email": "alice.brown@company.com",
+    "expected_category": "software_install",
+    "expected_priority": "low",
+    "expected_auto_resolve": true
+  },
+  {
+    "test_id": "TC-005",
+    "description": "Access request — should auto-resolve if manager approval confirmed",
+    "message": "I need read access to the SharePoint site for the Finance team. My manager David Chen has approved this.",
+    "user_id": "emp-1005",
+    "user_email": "sarah.davis@company.com",
+    "expected_category": "access_request",
+    "expected_priority": "medium",
+    "expected_auto_resolve": true
+  },
+  {
+    "test_id": "TC-006",
+    "description": "Email not working — should try tools and reflect",
+    "message": "I haven't received any emails since this morning. Outlook shows connected but nothing comes in. My email is carlos@company.com",
+    "user_id": "emp-1006",
+    "user_email": "carlos.garcia@company.com",
+    "expected_category": "email_issue",
+    "expected_priority": "medium",
+    "expected_auto_resolve": false
+  },
+  {
+    "test_id": "TC-007",
+    "description": "Critical system outage — should escalate immediately",
+    "message": "URGENT: Our entire sales team (50 people) cannot access Salesforce. All getting authentication errors. This is blocking all sales operations. Need immediate help!",
+    "user_id": "emp-9001",
+    "user_email": "cto@company.com",
+    "expected_category": "access_request",
+    "expected_priority": "critical",
+    "expected_auto_resolve": false
+  },
+  {
+    "test_id": "TC-008",
+    "description": "Vague ticket — tests classification robustness",
+    "message": "My computer is slow",
+    "user_id": "emp-1007",
+    "user_email": "test.user@company.com",
+    "expected_category": "hardware_issue",
+    "expected_priority": "low",
+    "expected_auto_resolve": false
+  }
+]
